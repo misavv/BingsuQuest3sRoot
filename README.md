@@ -1,3 +1,4 @@
+# This exploit is patched on the newest kernel (upd. 25 Dec 2026)
 # Quest 3S (`panther`) Runtime Root via CVE-2026-143204
 
 This package is a one-click root for a Meta Quest 3S on the `g3da5` kernel.
